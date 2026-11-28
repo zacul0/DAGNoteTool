@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/SRC/">
+    <Project Path="SRC/MainVisorCore/MainVisorCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MainVisorCore.Tests/MainVisorCore.Tests.csproj" />
+    <Project Path="tests/Engine.Tests/Engine.Tests.csproj" />
+  </Folder>
+  <Folder Name="/SRC/UI/">
+    <Project Path="SRC/UI/UI.csproj" />
+  </Folder>
+  <Folder Name="/SRC/Engine/">
+    <Project Path="SRC/Engine/Engine.csproj" />
+  </Folder>
+</Solution>

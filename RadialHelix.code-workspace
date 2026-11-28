@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"dotnet.defaultSolution": "${workspaceFolderBasename}.slnx",
+		"terminal.integrated.cwd": "${workspaceFolder}"
+	}
+}

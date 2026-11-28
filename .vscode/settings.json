@@ -1,0 +1,17 @@
+{
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  },
+  "dotnet.defaultSolution": "${workspaceFolderBasename}.slnx",
+  "editor.formatOnSave": true,
+  "files.encoding": "utf8",
+  // --- このワークスペース専用のターミナル設定 ---
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": {
+      "source": "Git Bash"
+    }
+  }
+}

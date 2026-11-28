@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(RepositoryContextRoot)SRC\MainVisorCore\MainVisorCore.csproj" />
+  </ItemGroup>
+
+  <Target Name="CopyUiPluginToHost" AfterTargets="Build">
+    <ItemGroup>
+      <UiPluginFile Include="$(TargetDir)**\*" Exclude="$(TargetDir)MainVisorCore.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(UiPluginFile)"
+          DestinationFiles="@(UiPluginFile->'$(RepositoryContextRoot)SRC\MainVisorCore\bin\$(Configuration)\$(TargetFramework)\Plugins\UI\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+  </Target>
+</Project>

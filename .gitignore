@@ -1,0 +1,9 @@
+# Csharp cache files
+*.cache
+*.vs
+*nuget/
+
+# Ignore Visual Studio temporary files, build results
+[Dd]ebug
+[Rr]elease
+[Oo]bj

@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "RadialHelix",
+  "classifications": [
+    "Avalonia",
+    "Desktop"
+  ],
+  "identity": "RadialHelix.Project",
+  "name": "RadialHelix",
+  "shortName": "radialhelix",
+  "sourceName": "RadialHelix",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
